@@ -1,0 +1,8 @@
+{
+  "appId": "com.kemusicya.app",
+  "appName": "Cyberyal",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
